@@ -1,7 +1,7 @@
 # Food-Delivery-Application-Design
 ## App UI Designs
 
-खाली माझ्या फूड डिलिव्हरी ॲप्लिकेशनचे UI डिझाइन्स दिले आहेत:
+Here are the UI design for My food Delivery Application
 
 ### 1. Welcome Page
 ![Welcome Page](food%20delivery%20application/1_WELCOME%20PAGE.png)
